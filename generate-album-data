@@ -34,6 +34,6 @@ rm ${BINARY_FILENAME}
 
 cd elm-generator
 echo "Running elm generator"
-./AlbumShuffler.ElmGenerator ../albums ../src
+./KassettenWechsler.ElmGenerator ../albums ../src
 cd ..
 rm -rf elm-generator
