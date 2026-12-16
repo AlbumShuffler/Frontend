@@ -44,7 +44,7 @@ jobs:
       run: npm install -g uglify-js
 
     - name: Install elm
-      run: npm install -g elm@0.19.3
+      run: npm install -g elm@0.19.3-0
 
     - name: Build project
       run: elm make src/Main.elm --optimize --output main.js
